@@ -281,7 +281,7 @@ object AchievementManager {
         if (!isOnHypixel) return
 
         when {
-            dianaStatsData.mobsSinceInq >= 1000 -> unlockAchievement(33)
+            dianaStatsData.mobsSinceInq >= 750 -> unlockAchievement(33)
             dianaStatsData.mobsSinceInq >= 500 -> unlockAchievement(32)
             dianaStatsData.mobsSinceInq >= 250 -> unlockAchievement(31)
         }
@@ -296,8 +296,8 @@ object AchievementManager {
         if (dianaStatsData.minotaursSinceStick >= 200) unlockAchievement(29)
 
         when {
-            dianaStatsData.champsSinceRelic >= 3000 -> unlockAchievement(65)
-            dianaStatsData.champsSinceRelic >= 1000 -> unlockAchievement(30)
+            dianaStatsData.champsSinceRelic >= 1500 -> unlockAchievement(65)
+            dianaStatsData.champsSinceRelic >= 500 -> unlockAchievement(30)
         }
     }
 
@@ -581,12 +581,12 @@ object AchievementManager {
 
         // Since
         addAchievement(29, "lf Stick", "200 Minotaur since Stick", "Common")
-        addAchievement(30, "lf Relic", "1000 Champions since Relic", "Uncommon")
-        addAchievement(65, "Where is my Relic?", "3000 champions since Relic", "Mythic", 30)
+        addAchievement(30, "lf Relic", "500 Champions since Relic", "Uncommon")
+        addAchievement(65, "Where is my Relic?", "1500 champions since Relic", "Mythic", 30)
 
         addAchievement(31, "lf Inquisitor", "250 mobs since Inquisitor", "Common")
         addAchievement(32, "You have legi Griffin right?", "500 mobs since Inquisitor", "Rare", 31)
-        addAchievement(33, "Why do you still play?", "1000 mobs since Inquisitor", "Legendary", 32)
+        addAchievement(33, "Why do you still play?", "750 mobs since Inquisitor", "Legendary", 32)
 
         addAchievement(34, "lf Chimera", "15 Inquisitors since Chimera", "Common")
         addAchievement(35, "So where is my Chimera?", "30 inquisitors since Chimera", "Epic", 34)
