@@ -521,11 +521,11 @@ object AchievementManager {
         addAchievement(14, "First Stick", "Get your first Stick", "Uncommon", repeatable = false)
         addAchievement(8, "Can i make a ladder now?", "Get 7 Sticks in one event", "Epic", 14)
         addAchievement(3, "Back-to-Back Stick", "Get 2 Sticks in a row", "Divine")
-        addAchievement(15, "1/6250", "Lootshare a Stick (1/6250)", "Impossible", hidden = true)
+        addAchievement(15, "1/1250", "Lootshare a Stick (1/1250)", "Impossible", hidden = true)
 
         // Champion
         addAchievement(16, "First Relic", "Get your first Relic", "Epic", repeatable = false)
-        addAchievement(17, "1/25000", "Lootshare a Relic (1/25000)", "Impossible", hidden = true)
+        addAchievement(17, "1/3333", "Lootshare a Relic (1/3333)", "Impossible", hidden = true)
         addAchievement(5, "Back-to-Back Relic", "Get 2 Relics in a row", "Impossible")
 
         // Sphinx
