@@ -54,6 +54,10 @@ internal object DropAnnouncer {
     fun playSound(sound: KProperty1<SoundSettingsData, String>, volume: KProperty1<SoundSettingsData, Float>) =
         playCustomSound(sound.get(DataManager.soundSettingsData), volume = volume.get(DataManager.soundSettingsData))
 
+    /**
+     * Tracks the drop first and then announces it. The messages read the counters, so they only include this drop in that order.
+     * @return the custom drop message for the party announce, null when the drop is on cooldown and was not counted
+     */
     fun onRareDrop(
         item: String,
         showMessageOrTitle: Boolean,
@@ -75,7 +79,7 @@ internal object DropAnnouncer {
             trackMagicFind(magicFind)
         }
         Tracker.trackItem(trackedId, amount, enforceCooldown)
-        val customMsg = drop?.let { DropMessages.checkCustomDropMessage(it, magicFind, ls) } ?: (false to "")
+        val customMsg = drop?.let { DropMessages.checkCustomDropMessage(it, magicFind, ls) } ?: false to ""
 
         val mfPrefix = mfText(magicFind)
         val isCoG = itemId == "CROWN_OF_GREED"
