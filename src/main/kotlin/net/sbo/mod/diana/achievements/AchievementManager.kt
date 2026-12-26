@@ -212,6 +212,7 @@ object AchievementManager {
         }
 
         if (itemsData.MINOS_RELIC >= 1) unlockAchievement(16)
+        if (itemsData.MINOS_RELIC >= 9) unlockAchievement(136)
 
         when {
             daedalusStickCount >= 7 -> unlockAchievement(8)
@@ -500,7 +501,7 @@ object AchievementManager {
     }
 
     private fun addAllAchievements() {
-        // Last added achievement id: 135
+        // Last added achievement id: 136
 
         // inquisitor
         addAchievement(1, "Back-to-Back Chimera", "Get 2 Chimera in a row", "Mythic")
@@ -530,6 +531,7 @@ object AchievementManager {
         addAchievement(16, "First Relic", "Get your first Relic", "Epic", repeatable = false)
         addAchievement(17, "1/3333", "Lootshare a Relic (1/3333)", "Impossible", hidden = true)
         addAchievement(5, "Back-to-Back Relic", "Get 2 Relics in a row", "Impossible")
+        addAchievement(136, "Hephaestus Relic", "Get 9 Relics in an event", "Celestial")
 
         // Sphinx
         addAchievement(115, "What do i click?", "Get your first Sphinx", "Uncommon", repeatable = false)
