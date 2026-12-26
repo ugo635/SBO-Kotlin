@@ -271,6 +271,9 @@ object AchievementManager {
 
         val eventProfit = totalProfit(dianaTrackerMayorData) + CrownOfAvarice.getProfit(dianaTrackerMayorData).toLong()
         if (eventProfit >= 1_000_000_000L) unlockAchievement(84)
+
+        if (totalBraided >= 1) unlockAchievement(134)
+        if (totalBraided >= 2) unlockAchievement(135)
     }
 
     fun trackSince() {
@@ -497,7 +500,7 @@ object AchievementManager {
     }
 
     private fun addAllAchievements() {
-        // Last added achievement id: 133
+        // Last added achievement id: 135
 
         // inquisitor
         addAchievement(1, "Back-to-Back Chimera", "Get 2 Chimera in a row", "Mythic")
@@ -638,6 +641,10 @@ object AchievementManager {
         addAchievement(71, "Burrow Maniac", "Get 900 burrows/hour (5h playtime)", "Divine", 70)
         addAchievement(72, "Nice macro!", "Get 1000 burrows/hour (5h playtime)", "Impossible", 71, hidden = true)
 
+        // Braided
+        addAchievement(134, "That's not a regular feather?", "Get a braided feather", "Rare")
+        addAchievement(135, "2 feathers? Surely I can fly with this", "Get 2 braided feather in an event", "Mythic")
+
         // Other
         addAchievement(73, "Can I craft a Chimera sword now?", "Get 1 stick & 2 chimeras in 1 event", "Epic")
         addAchievement(74, "Can I craft a Relic sword now?", "Get 1 stick & 2 relics in 1 event", "Legendary")
@@ -655,7 +662,7 @@ object AchievementManager {
         addAchievement(128, "Got 'Em All", "Get every diana drop in 1 event", "Celestial")
 
         addAchievement(92, "Why am I not getting a wool???", "Hit a king with a shear", "Uncommon", hidden = true, repeatable = false)
-        addAchievement(93, "Why are you doing this?", "Hit a Manticore with 'core' in item name", "Uncommon", hidden = true, repeatable = false)
+        addAchievement(93, "Why are you doing this?", "Hit a Manticore with 'core' in the item name", "Uncommon", hidden = true, repeatable = false)
         addAchievement(118, "No wool? Sell his soul to the devil!", "Get a King's soul", "Epic", hidden = true, repeatable = false)
 
         addAchievement(119, "Knowledge is Power", "Get Myth the Fish from answering Sphinx question correct", "Mythic", hidden = true)
