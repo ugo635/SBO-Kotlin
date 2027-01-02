@@ -548,7 +548,6 @@ object AchievementManager {
         addAchievement(111, "First Lootshare Wool", "Lootshare your first Wool", AchievementRarity.DIVINE)
         addAchievement(82, "Back-to-Back Lootshare Wool", "Lootshare 2 Wools in a row", AchievementRarity.IMPOSSIBLE)
         addAchievement(131, "Very greedy I see", "Get 10 Crown of Greeds in 1 event", AchievementRarity.LEGENDARY)
-//        addAchievement(88, "Let your party cope!", "Die to your Minos King", AchievementRarity.RARE) // TODO
 
         // Gaia Construct
         addAchievement(142, "It was runic I swear 🤓", "Die to a Runic Gaia Construct", AchievementRarity.EPIC)
@@ -653,10 +652,6 @@ object AchievementManager {
         addAchievement(86, "It could look better", "Get a Mythological Dye", AchievementRarity.EPIC)
 
         addAchievement(84, "Those coins gotta be heavy?", "Make 1b profit in 1 event", AchievementRarity.LEGENDARY)
-
-//        addAchievement(89, "Ever heard of gr*ss?", "Get top 100 king bestiary", AchievementRarity.LEGENDARY, repeatable = false) // TODO
-//        addAchievement(90, "Get a j*b", "Get top 10 king bestiary", AchievementRarity.MYTHIC, repeatable = false) // TODO
-//        addAchievement(91, "King of the Hill", "Get top 1 king bestiary", AchievementRarity.IMPOSSIBLE, repeatable = false) // TODO
 
         addAchievement(128, "Got 'Em All", "Get every diana drop in 1 event", AchievementRarity.CELESTIAL)
 
